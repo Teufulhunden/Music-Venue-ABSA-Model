@@ -26,7 +26,7 @@ If a sentence expresses both positive and negative sentiment toward the same asp
 
 - **Annotators:** 2
 - **Quality Review:** 1 additional reviewer
-- **Annotation approach:** Human-annotated aspect-level sentiment labels.
+- **Annotation approach:** Human-annotated and AI assisted aspect-level sentiment labels.
 
 ## Model Development
 
